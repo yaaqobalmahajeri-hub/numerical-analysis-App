@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Numerical Analysis Course",
+  "description": "An interactive web application for learning numerical analysis, featuring textual explanations, interactive simulations, charts, and real-world examples. The content is presented in Arabic to cater to students.",
+  "requestFramePermissions": []
+}
